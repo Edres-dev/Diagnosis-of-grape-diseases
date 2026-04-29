@@ -1,0 +1,19 @@
+# YOLOv8 dataset configuration (example)
+# This mirrors the structure used to train the disease-classification model
+# (disease_best.pt). Paths are relative to this file's location once you
+# export a dataset from Roboflow in YOLOv8 format.
+
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3   # number of classes
+names:
+  0: black_rot
+  1: downy_mildew
+  2: powdery_mildew
+
+# Notes:
+# - The leaf-verification (detector) model uses its own data.yaml with
+#   nc: 2 and names: {0: vines_leaf, 1: other_leaf}.
+# - Images were exported at 640x640 after preprocessing/augmentation in Roboflow.

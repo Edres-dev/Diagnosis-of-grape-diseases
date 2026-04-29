@@ -1,0 +1,73 @@
+# OS and editors
+.DS_Store
+Thumbs.db
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.iml
+.idea/
+.vscode/
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# Local environment files
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# .NET
+**/bin/
+**/obj/
+**/*.csproj.user
+
+# Node / frontend
+**/node_modules/
+**/dist/
+**/coverage/
+**/.vite/
+
+# Python
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/.venv/
+**/venv/
+
+# Flutter / Dart / Android / iOS generated files
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.pub/
+**/build/
+**/.gradle/
+**/android/local.properties
+**/ios/Flutter/ephemeral/
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/macos/Flutter/ephemeral/
+**/windows/flutter/ephemeral/
+**/linux/flutter/ephemeral/
+
+# Workspace-specific runtime data and secrets
+DOGD_API/appsettings.Local.json
+DOGD_API/firebase-key.json
+DOGD_API/wwwroot/uploads/*
+!DOGD_API/wwwroot/uploads/.gitkeep
+DOGD_API/wwwroot/tts/*
+!DOGD_API/wwwroot/tts/.gitkeep
+
+flutter_application_55555/env_backups/
+flutter_application_55555/dart_defines.local.json
+flutter_application_55555/android/app/google-services.json
+flutter_application_55555/android/app/google-services1.json
+flutter_application_55555/ios/Runner/GoogleService-Info.plist
+flutter_application_55555/lib/firebase_options.dart
+flutter_application_55555/android/app/src/main/AndroidManifest.xml
+.env
+*.properties
+grape-ai-service/model_AI/*.pt
